@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name=""viewpoint" content+"width=device-width,initia"
+        <title>VizALgo</title>
+    </head>
+    <body>
+        <div class="container">
+            <div class="nav">
+                <h1>VIzAlgo</h1>
+                <div Class="menu">
+                <a herf="">Home</a>
+                <a herf="">Dashboard</a>
+                <a herf="">Datastructures</a>
+                <a herf="">Algorithms</a>
+                <a herf="">About</a>
+            </div>
+            <div Class="main"></div>
+</div>
+</body>
+</html>
